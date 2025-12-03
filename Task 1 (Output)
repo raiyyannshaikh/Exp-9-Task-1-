@@ -1,0 +1,31 @@
+Enter details of 5 students:
+
+Student 1:
+Enter Name: Ali
+Enter Roll Number: 1
+Enter Total Marks: 89
+
+Student 2:
+Enter Name: Sara
+Enter Roll Number: 2
+Enter Total Marks: 95
+
+Student 3:
+Enter Name: John
+Enter Roll Number: 3
+Enter Total Marks: 76
+
+Student 4:
+Enter Name: Meera
+Enter Roll Number: 4
+Enter Total Marks: 88
+
+Student 5:
+Enter Name: Kabir
+Enter Roll Number: 5
+Enter Total Marks: 92
+
+--- Topper Details ---
+Name: Sara
+Roll Number: 2
+Total Marks: 95.00
